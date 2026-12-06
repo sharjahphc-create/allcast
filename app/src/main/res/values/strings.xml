@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">Cast Receiver</string>
+    <string name="default_device_name">My Cast Receiver</string>
+
+    <!-- Home Screen -->
+    <string name="home_subtitle">Unified AirPlay &amp; DLNA Receiver</string>
+    <string name="receiver_switch_label">Master Receiver</string>
+    <string name="receiver_master_on_subtitle">Foreground service running</string>
+    <string name="receiver_master_off_subtitle">Both receivers stopped</string>
+    <string name="toggle_airplay_title">AirPlay</string>
+    <string name="toggle_airplay_subtitle">Video, HLS, Photos &amp; Mirroring</string>
+    <string name="toggle_dlna_title">DLNA / UPnP</string>
+    <string name="toggle_dlna_subtitle">Video, Audio, Photos &amp; GENA</string>
+    <string name="protocol_active_label">Active Protocol</string>
+    <string name="protocol_none_ready">Standby · Waiting for cast</string>
+    <string name="protocol_none_off">Off</string>
+    <string name="status_active_airplay">AirPlay · Playing: %1$s</string>
+    <string name="status_active_airplay_paused">AirPlay · Paused: %1$s</string>
+    <string name="status_active_airplay_mirror">AirPlay Mirroring Active</string>
+    <string name="status_active_dlna">DLNA · Playing: %1$s</string>
+    <string name="status_active_dlna_paused">DLNA · Paused: %1$s</string>
+    <string name="receiver_status_waiting">Waiting for AirPlay or DLNA cast</string>
+    <string name="receiver_status_stopped">Receiver is off</string>
+    <string name="receiver_status_loading">Loading: %1$s</string>
+    <string name="label_device_name">Shared Device Name</string>
+    <string name="label_ip_address">Network Address</string>
+    <string name="label_ports">Protocol Ports</string>
+    <string name="label_no_wifi">Not connected to Wi-Fi / LAN</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_open_player">Open Player</string>
+    <string name="action_open_mirror">Open Mirroring</string>
+    <string name="action_stop_cast">Stop Session</string>
+    <string name="home_hint_cast_from">Cast via AirPlay (iPhone, iPad, Mac) or DLNA (BubbleUPnP, VLC, Windows). Newest session automatically takes over.</string>
+    <string name="label_subscribers_count">%1$d DLNA controller(s)</string>
+    <string name="permission_notifications_rationale">Allow notifications so AirPlay and DLNA stay active in the background.</string>
+    <string name="action_allow_notifications">Allow Notifications</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Receiver Settings</string>
+    <string name="settings_device_name_label">Shared Friendly Device Name</string>
+    <string name="settings_device_name_hint">Used by BOTH AirPlay (_airplay._tcp / _raop._tcp) and DLNA (MediaRenderer:1) on your Wi-Fi network.</string>
+    <string name="settings_save">Save Name</string>
+    <string name="settings_saved_feedback">Device name saved and re-announced on both AirPlay and DLNA</string>
+    <string name="settings_reset_default">Reset to Default</string>
+    <string name="settings_device_info_title">AirPlay &amp; DLNA Technical Details</string>
+    <string name="settings_udn_label">DLNA Persistent UDN</string>
+    <string name="settings_description_url_label">DLNA Description XML</string>
+    <string name="settings_airplay_id_label">AirPlay Device ID</string>
+    <string name="settings_airplay_url_label">AirPlay Server Info</string>
+    <string name="action_back">Back</string>
+
+    <!-- Player & Mirroring Screens -->
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_seek_back">Seek backward 10 seconds</string>
+    <string name="player_seek_forward">Seek forward 10 seconds</string>
+    <string name="player_stop">Stop and return</string>
+    <string name="player_untitled_media">Cast Media</string>
+    <string name="player_photo_badge">PHOTO</string>
+    <string name="player_audio_badge">AUDIO</string>
+    <string name="player_video_badge">VIDEO</string>
+    <string name="badge_protocol_dlna">DLNA</string>
+    <string name="badge_protocol_airplay">AIRPLAY</string>
+    <string name="player_tv_hint">OK: Play/Pause · Left/Right: Seek · Back: Exit</string>
+    <string name="mirror_tv_hint">AirPlay Screen Mirroring · Press Back or Stop to exit</string>
+    <string name="player_muted">Muted</string>
+    <string name="player_volume_percent">Volume %1$d%%</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notification_channel_name">Cast Receiver Service</string>
+    <string name="notification_channel_description">Keeps both AirPlay and DLNA receivers discoverable and playing in the background.</string>
+    <string name="notification_title_waiting">%1$s is ready</string>
+    <string name="notification_action_stop">Turn Off</string>
+</resources>

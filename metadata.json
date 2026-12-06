@@ -1,0 +1,6 @@
+{
+  "name": "Cast Receiver",
+  "description": "DLNA/UPnP Media Renderer for Android tablets and Android TV supporting video, audio, and photo casting via SSDP, SOAP, GENA, NanoHTTPD, and Media3 ExoPlayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
